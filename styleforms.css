@@ -7,6 +7,7 @@
     justify-content: center;
     border: 1px solid #333;
     margin: 20px;
+    background-color: #f4f4f4;
 }
 
 .form-section form,
@@ -16,13 +17,31 @@
 }
 
 .form-section input,
-.form-section textarea,
-.form-section button {
+.form-section textarea {
     width: 100%;
     padding: 0.75rem;
     font-size: 1rem;
+    margin-top: 10px;
 }
 ::placeholder {
     color: #333;
     font-family: Arial, Helvetica, sans-serif;
+}
+.form-section button {
+    background-color: bisque;
+    width: 100%;
+    padding: 0.75rem;
+    font-style: 1rem;
+    border-radius: 10px;
+    margin-top: 20px;
+    font-weight: bold;
+    border: 1px solid black;
+}
+.form-section input:hover {
+    transform: scale(1.02);
+}
+.form-section button:hover {
+    transform: scale(1.03);
+    background-color: rgba(255, 255, 0, 0.5);
+    border: 2px solud black;
 }
