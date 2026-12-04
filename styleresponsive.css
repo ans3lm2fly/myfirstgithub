@@ -60,4 +60,17 @@
     padding: 50px 20px;
     gap: 30px;
     }
+    .services .container30 {
+    display: flex;
+    justify-content: center;
+    margin: 20px;
+    }
+    .services .container4 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    flex-direction: column;
+    margin-bottom: 20px;
+    }
 }
